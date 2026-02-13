@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Opinión",
+    "content": "Los llamamientos a una estrategia electoral unida responden a la inquietud del votante que ve con temor el ascenso ultra",
+    "url": "https://elpais.com/opinion/editoriales/",
+    "image_url": "https://imagenes.elpais.com/resizer/v2/7PU3VXDQLBKP5JJRUPI7Q2ZBUQ.jpg?auth=e624381427cdb36597e214449ec74ffd81147a54367cf54a8d359dae19ce8dad&width=414&height=233&smart=true",
+    "image_path": "output/images\\7PU3VXDQLBKP5JJRUPI7Q2ZBUQ.jpg",
+    "translated_title": "Opinion"
+  },
+  {
+    "title": "Prevenir salva vidas",
+    "content": "Los virulentos temporales que azotan la Península han puesto de relieve las lecciones aprendidas en materia de emergencias",
+    "url": "https://elpais.com/opinion/2026-02-13/prevenir-salva-vidas.html",
+    "image_url": "https://imagenes.elpais.com/resizer/v2/TAMD65JGRBNNVC6YU4R3UXMY34.jpg?auth=4e3c397032fbd2d28ea4b3f58ad08c98941c3e31530082759092e43273afb545&width=414",
+    "image_path": "output/images\\TAMD65JGRBNNVC6YU4R3UXMY34.jpg",
+    "translated_title": "Prevention saves lives"
+  },
+  {
+    "title": "Opinión",
+    "content": "Vox no es una moda pasajera y el bipartidismo, al alimón, tiene parte de responsabilidad",
+    "url": "https://elpais.com/opinion/tribunas/",
+    "image_url": "https://imagenes.elpais.com/resizer/v2/OY65ZQHE3JKKXHFYCEHFM6JT5E.jpg?auth=d65af5cd24be121aad033a0eca0320538caa6b5890510132f6fa0e4db8ba4f58&width=414&height=233&focal=2292%2C1498",
+    "image_path": "output/images\\OY65ZQHE3JKKXHFYCEHFM6JT5E.jpg",
+    "translated_title": "Opinion"
+  },
+  {
+    "title": "El arte de escribir sobre arte",
+    "content": "Un día abordaremos las últimas obras de los grandes maestros como un compendio de sus vidas creativas o testamentos artísticos",
+    "url": "https://elpais.com/opinion/2026-02-13/el-arte-de-escribir-sobre-arte.html",
+    "image_url": "https://imagenes.elpais.com/resizer/v2/LNRFARCW2BED7PKUKNSSNJPM4A.jpg?auth=efa5834335ce56499dd1d0e169d6ab850f2a48a5dcb20dd37f93d7b5521cb7a9&width=414",
+    "image_path": "output/images\\LNRFARCW2BED7PKUKNSSNJPM4A.jpg",
+    "translated_title": "The art of writing about art"
+  },
+  {
+    "title": "Opinión",
+    "content": "Los llamamientos a una estrategia electoral unida responden a la inquietud del votante que ve con temor el ascenso ultra\n\nLos virulentos temporales que azotan la Península han puesto de relieve las lecciones aprendidas en materia de emergencias",
+    "url": "https://elpais.com/opinion/",
+    "image_url": "https://imagenes.elpais.com/resizer/v2/AKJ46JCQ7NCBHBSKVMKYJYSHWA.jpg?auth=ed73a9356599dd6f2e860c7b199825382f765e68c40cfc46383ec67e491cf2c6&width=414&height=233&smart=true",
+    "image_path": "output/images\\AKJ46JCQ7NCBHBSKVMKYJYSHWA.jpg",
+    "translated_title": "Opinion"
+  }
+]
